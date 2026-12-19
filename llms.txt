@@ -2,6 +2,6 @@
 
 > Minify HTML, CSS and JavaScript in your browser. Paste a snippet or process several files in one batch.
 
-- [Open the app](https://assetzip.kio.run/#app)
+- [Open the app](https://www.5kbs.com/en/app/assetzip)
 - [Tiếng Việt](https://assetzip.kio.run/vi/)
 - [5KBS](https://www.5kbs.com/en/app/assetzip)
