@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://assetzip.kio.run/sitemap.xml
